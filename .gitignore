@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset (very large)
+data/
+
+# VS Code settings
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Results (optional - you can choose)
+# results/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
